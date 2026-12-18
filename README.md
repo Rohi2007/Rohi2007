@@ -1,10 +1,10 @@
 <div align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v3/portrait-static.png">
-    <img src="./assets/v3/portrait-original-reveal.gif" width="320" alt="Original photograph of Prathipati Rohith gradually revealed in a dot matrix, without zoom or cropping">
+    <img src="./assets/v3/portrait-original-reveal.gif" width="320" alt="Original photograph of PRATHIPATI ROHITH gradually revealed in a dot matrix, without zoom or cropping">
   </picture>
   <br />
-  <img src="./assets/v3/typing.svg" width="600" alt="Prathipati Rohith — Software Developer and Visual Creator">
+  <img src="./assets/v3/typing.svg" width="600" alt="PRATHIPATI ROHITH — Software Developer and Visual Creator">
   <br />
 
   <a href="https://www.linkedin.com/in/prathipati-rohith-a320b8324/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
@@ -21,7 +21,7 @@
   <img width="100%" src="./assets/v3/about.svg" alt="Aditya University CSE 2028: developer exploring full-stack development, AI and automation; visual creator exploring photography, film and editing. 100+ LeetCode problems and media work with NSS and EDC.">
 </picture>
 
-I'm **Prathipati Rohith**, a third-year CSE student at Aditya University (2024–2028). I build full-stack applications and AI-powered solutions, and I explore visual storytelling through photography, videography and editing.
+I'm **PRATHIPATI ROHITH**, a third-year CSE student at Aditya University (2024–2028). I build full-stack applications and AI-powered solutions, and I explore visual storytelling through photography, videography and editing.
 
 I started photography out of curiosity and developed an interest in planning an entire story before recording the first frame. Today, I independently handle media production within my NSS unit and EDC activities, alongside my technical work.
 
