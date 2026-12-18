@@ -1,0 +1,54 @@
+name: Refresh Rohith profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rohith-profile.yml'
+      - 'scripts/rohith_visuals.py'
+      - 'assets/v3/projects.json'
+permissions:
+  contents: write
+concurrency:
+  group: rohith-profile-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate 3D contribution landscape
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Select theme-specific 3D graphics
+        run: |
+          mkdir -p assets/v3/generated
+          cp profile-3d-contrib/profile-night-rainbow.svg assets/v3/generated/3d-dark.svg
+          cp profile-3d-contrib/profile-gitblock.svg assets/v3/generated/3d-light.svg
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            assets/v3/generated/snake-dark.svg?palette=github-dark&color_snake=%23e1ba79
+            assets/v3/generated/snake-light.svg?palette=github-light&color_snake=%236da98d
+      - name: Generate live cards and statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/rohith_visuals.py
+      - name: Commit generated visual assets only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/v3/generated
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Rohith profile activity and project cards"
+            git pull --rebase
+            git push
+          fi

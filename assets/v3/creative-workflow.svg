@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="166" viewBox="0 0 900 166" role="img" aria-label="Creative workflow: plan shots, shoot photography or videography, edit and publish">
+<title>Creative production workflow</title>
+<rect x="1" y="1" width="898" height="164" rx="12" fill="#151b22" stroke="#38454d"/>
+<g fill="none" stroke="#4b5f55" stroke-width="2"><path d="M188 75H267M403 75H482M618 75H697"/></g>
+<g fill="none" stroke="#6da98d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M254 70l7 5-7 5M469 70l7 5-7 5M684 70l7 5-7 5"/></g>
+<g stroke="#e1ba79" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<rect x="95" y="25" width="40" height="46" rx="5"/><rect x="105" y="21" width="20" height="10" rx="3"/><path d="M105 41h20M105 51h20M105 61h15"/>
+<rect x="308" y="32" width="50" height="35" rx="5"/><path d="M319 32l5-7h17l5 7"/><circle cx="333" cy="49" r="10"/>
+<rect x="523" y="28" width="50" height="40" rx="5"/><path d="M525 48h46M534 55h11M550 55h13M533 38h15M554 38h10"/>
+<rect x="739" y="28" width="48" height="41" rx="5"/><path d="M763 59V38M754 47l9-9 9 9"/>
+</g>
+<g text-anchor="middle" font-family="sans-serif" fill="#e6edf3" font-weight="bold" font-size="20"><text x="115" y="98">Plan</text><text x="333" y="98">Shoot</text><text x="548" y="98">Edit</text><text x="763" y="98">Publish</text></g>
+<g text-anchor="middle" font-family="sans-serif" fill="#a0aab5" font-size="14"><text x="115" y="121">Concept &amp; shot list</text><text x="333" y="121">Photos &amp; videos</text><text x="548" y="121">Story &amp; design</text><text x="763" y="121">Social content</text></g>
+<text x="450" y="151" text-anchor="middle" font-family="monospace" font-size="13" fill="#c58e49">End-to-end media production</text>
+</svg>

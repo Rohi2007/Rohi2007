@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 246" width="900" height="246" role="img" aria-label="Full-stack developer and visual creator at Aditya University, graduating in 2028">
+<title>Two disciplines, one identity</title>
+<defs><linearGradient id="line"><stop stop-color="#6da98d"/><stop offset="1" stop-color="#c58e49"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="244" rx="12" fill="#151b22" stroke="#38454d"/>
+<path d="M18 2H882" stroke="url(#line)" stroke-width="3"/>
+<text x="24" y="36" font-family="monospace" font-size="13" fill="#a3b6aa">ADITYA UNIVERSITY / B.TECH CSE / 2028</text>
+<text x="24" y="73" font-family="sans-serif" font-size="29" font-weight="bold" fill="#e6edf3">Two disciplines. One identity.</text>
+<rect x="24" y="94" width="420" height="110" rx="8" fill="#192620" stroke="#344d42"/>
+<rect x="456" y="94" width="420" height="110" rx="8" fill="#28231a" stroke="#514335"/>
+<g stroke="#8dc2a3" fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(41 114)">
+<rect x="0" y="0" width="55" height="43" rx="5"/><path d="M16 14L8 21l8 7M39 14l8 7-8 7M31 10l-7 23"/>
+</g>
+<text x="112" y="127" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e6edf3">The Developer</text>
+<text x="112" y="152" font-family="sans-serif" font-size="16" fill="#afc3ba">Full-stack • AI • Automation</text>
+<text x="112" y="176" font-family="sans-serif" font-size="15" fill="#91a99c">Building useful software.</text>
+<g stroke="#e1ba79" fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(473 114)">
+<rect x="0" y="6" width="55" height="38" rx="5"/><path d="M12 6l5-6h18l5 6"/><circle cx="28" cy="25" r="11"/><circle cx="28" cy="25" r="6"/>
+</g>
+<text x="544" y="127" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e6edf3">The Creator</text>
+<text x="544" y="152" font-family="sans-serif" font-size="16" fill="#d1c0a4">Photography • Film • Editing</text>
+<text x="544" y="176" font-family="sans-serif" font-size="15" fill="#c0a77f">Turning moments into stories.</text>
+<text x="24" y="228" font-family="monospace" font-size="14" fill="#a0aab5">100+ LeetCode problems</text><text x="876" y="228" text-anchor="end" font-family="monospace" font-size="14" fill="#a0aab5">NSS + EDC media</text>
+</svg>

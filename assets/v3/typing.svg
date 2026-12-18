@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="86" viewBox="0 0 700 86" role="img" aria-label="Prathipati Rohith, Software Developer and Visual Creator">
+<title>Prathipati Rohith — Developer and Creator</title>
+<text x="350" y="28" text-anchor="middle" font-family="monospace" font-size="25" font-weight="bold" fill="#70a98b">Prathipati Rohith</text>
+<defs><clipPath id="typing"><rect x="0" y="37" width="700" height="33"><animate attributeName="width" values="0;700;700;0" keyTimes="0;.35;.90;1" dur="4s" repeatCount="indefinite"/></rect></clipPath></defs>
+<g font-family="monospace" font-size="19" text-anchor="middle" fill="#c58e49" clip-path="url(#typing)">
+<text x="350" y="60" opacity="1">Software Developer<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;.333;.999;1" dur="12s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="350" y="60" opacity="0">Visual Creator<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.333;.666;1" dur="12s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="350" y="60" opacity="0">AI &amp; Automation Enthusiast<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.333;.666;1" dur="12s" calcMode="discrete" repeatCount="indefinite"/></text>
+</g>
+<text x="350" y="82" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8b949e">Beyond the code. Behind the lens.</text>
+</svg>

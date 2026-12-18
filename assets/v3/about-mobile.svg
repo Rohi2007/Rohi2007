@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="315" viewBox="0 0 420 315" role="img" aria-label="Software developer and visual creator at Aditya University, class of 2028">
+<rect x="1" y="1" width="418" height="313" rx="13" fill="#151b22" stroke="#38454d"/>
+<text x="19" y="29" font-family="monospace" font-size="11.5" fill="#a3b6aa">ADITYA UNIVERSITY / B.TECH CSE / 2028</text>
+<text x="19" y="56" font-family="sans-serif" font-size="21" font-weight="bold" fill="#e6edf3">Two disciplines. One identity.</text>
+<rect x="19" y="72" width="382" height="93" rx="8" fill="#192620" stroke="#344d42"/>
+<g stroke="#8dc2a3" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="97" width="43" height="36" rx="5"/><path d="M47 108l-7 7 7 7m17-14 7 7-7 7m-8-16-5 20"/></g>
+<text x="91" y="101" font-family="sans-serif" font-size="20" fill="#e6edf3" font-weight="bold">The Developer</text>
+<text x="91" y="125" font-family="sans-serif" font-size="14" fill="#afc3ba">Full-stack · AI · Automation</text><text x="91" y="147" font-family="sans-serif" font-size="13" fill="#91a99c">Building useful software.</text>
+<rect x="19" y="176" width="382" height="93" rx="8" fill="#28231a" stroke="#514335"/>
+<g stroke="#e1ba79" fill="none" stroke-width="2.4" stroke-linejoin="round"><rect x="34" y="203" width="43" height="33" rx="5"/><path d="M43 203l5-6h14l5 6"/><circle cx="55" cy="219" r="9"/></g>
+<text x="91" y="205" font-family="sans-serif" font-size="20" fill="#e6edf3" font-weight="bold">The Creator</text>
+<text x="91" y="229" font-family="sans-serif" font-size="14" fill="#d1c0a4">Photography · Film · Editing</text><text x="91" y="251" font-family="sans-serif" font-size="13" fill="#c0a77f">Turning moments into stories.</text>
+<text x="19" y="294" font-family="monospace" font-size="12" fill="#a0aab5">100+ LeetCode problems · NSS + EDC media</text>
+</svg>

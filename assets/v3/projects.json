@@ -1,0 +1,6 @@
+[
+ {"slug":"call","repo":"AI-Call-Assist","title":"AI Call Assist","description":"AI-assisted call handling and summaries","accent":"#6DA98D","symbol":"call"},
+ {"slug":"agent","repo":"AI-AGENT-PROJECT","title":"AI Agent Project","description":"Photography and videography domain","accent":"#C58E49","symbol":"camera"},
+ {"slug":"game","repo":"Endmin_Showdown","title":"Endmin Showdown","description":"Competitive Java desktop gaming","accent":"#728BC3","symbol":"game"},
+ {"slug":"leave","repo":"Factuly-Leave-Management-System-Team-","title":"Faculty Leave System","description":"Role-based approvals and availability","accent":"#9C9EBF","symbol":"calendar"}
+]
