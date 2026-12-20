@@ -7,6 +7,7 @@
   <img src="./assets/v3/typing.svg" width="600" alt="PRATHIPATI ROHITH — Software Developer and Visual Creator">
   <br />
 
+  <a href='https://rohith-portfolio-black.vercel.app'><img src='https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&amp;logo=vercel&amp;logoColor=white' alt='Portfolio'></a>
   <a href="https://www.linkedin.com/in/prathipati-rohith-a320b8324/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:prohith0803@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
   <a href="https://www.instagram.com/rohith_archive/"><img src="https://img.shields.io/badge/rohith__archive-C58E49?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
